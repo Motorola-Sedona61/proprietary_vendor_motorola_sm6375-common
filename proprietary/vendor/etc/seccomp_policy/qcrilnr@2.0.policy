@@ -90,6 +90,7 @@ rt_sigreturn: 1
 exit_group: 1
 getegid: 1
 execve: 1
+execveat: 1
 fchmodat: 1
 epoll_create1: 1
 epoll_pwait: 1
